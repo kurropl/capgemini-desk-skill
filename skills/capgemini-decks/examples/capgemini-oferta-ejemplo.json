@@ -1,0 +1,725 @@
+{
+ "spec_version": "0.1",
+ "mode": "deck_detailed",
+ "meta": {
+  "title": "Una cadena de suministro que anticipa",
+  "subtitle": "Propuesta de Capgemini para Aurora Retail Group",
+  "company_name": "Capgemini Invent",
+  "audience": "Comité de dirección de Aurora Retail Group",
+  "date": "2026-12-09",
+  "language": "en-US",
+  "confidentiality": "Ejemplo ilustrativo: el cliente y todas las cifras son ficticios",
+  "theme": "capgemini"
+ },
+ "storyline": {
+  "governing_thought": "Aurora debería automatizar su cadena de suministro con IA en cuatro fases, porque el proyecto se paga solo en medio año",
+  "exec_summary": [
+   {
+    "id": "1",
+    "text": "El cuello de botella es manual: seis de cada diez procesos dependen de una persona",
+    "supports": [
+     "1"
+    ]
+   },
+   {
+    "id": "2",
+    "text": "Proponemos cuatro fases que suben el ahorro hasta 12 M€ al año con la inversión centrada en datos e IA",
+    "supports": [
+     "2",
+     "3",
+     "4",
+     "6",
+     "7"
+    ]
+   },
+   {
+    "id": "3",
+    "text": "El caso de negocio se sostiene: la inversión se recupera en seis meses",
+    "supports": [
+     "5"
+    ]
+   }
+  ],
+  "next_steps": [
+   {
+    "action": "Validar el alcance de la fase 1 con Operaciones",
+    "owner": "Aurora y Capgemini",
+    "timing": "Enero 2027"
+   },
+   {
+    "action": "Lanzar el piloto de previsión en dos categorías",
+    "owner": "Capgemini",
+    "timing": "Febrero 2027"
+   }
+  ]
+ },
+ "decision_audit": {
+  "constraints": [
+   {
+    "item": "La inversión debe recuperarse en menos de un año",
+    "reflected": true,
+    "effect": "el plan se mide por el tiempo de recuperación",
+    "slide_ids": [
+     "5"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "option": "Automatizar toda la red de una vez",
+    "verdict": "rejected",
+    "why": "concentra el riesgo y retrasa el primer ahorro",
+    "triage": "body",
+    "slide_ids": [
+     "2"
+    ]
+   }
+  ],
+  "failure_threshold": {
+   "driver": "precisión de la previsión de demanda",
+   "threshold": "si no mejora la previsión actual el ahorro de las fases 3 y 4 cae",
+   "range": "no dimensionado: se mide en el piloto",
+   "triage": "body",
+   "slide_ids": [
+    "2"
+   ]
+  },
+  "consistency": {
+   "headline": "Aurora debería automatizar su cadena de suministro con IA en cuatro fases",
+   "holds": true,
+   "fix": ""
+  },
+  "cases": {
+   "base": "la previsión mejora de forma sostenida",
+   "stress": "solo se alcanzan las fases 1 y 2 y aun así hay ahorro",
+   "holds_in_stress": true,
+   "slide_ids": [
+    "2"
+   ]
+  },
+  "gates": [
+   {
+    "metric": "mejora de la precisión de previsión en el piloto",
+    "threshold": "menos del 50% de la mejora prevista",
+    "when": "fin del piloto",
+    "response": "reordenar fases y reforzar los datos",
+    "slide_ids": [
+     "2"
+    ]
+   },
+   {
+    "metric": "meses de recuperación de la inversión tras la fase 2",
+    "threshold": "más de 12 meses",
+    "when": "revisión trimestral",
+    "response": "frenar la fase 3 hasta recalcular el caso",
+    "slide_ids": [
+     "5"
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "1",
+   "title": "Punto de partida",
+   "exec_item_id": "1"
+  },
+  {
+   "id": "2",
+   "title": "Propuesta",
+   "exec_item_id": "2"
+  },
+  {
+   "id": "3",
+   "title": "Caso de negocio",
+   "exec_item_id": "3"
+  }
+ ],
+ "slides": [
+  {
+   "id": "c",
+   "role": "cover",
+   "status": "filled"
+  },
+  {
+   "id": "es",
+   "role": "exec_summary",
+   "status": "filled",
+   "archetype": "exec-summary",
+   "message_type": "navigation"
+  },
+  {
+   "id": "1",
+   "role": "content",
+   "section_id": "1",
+   "status": "filled",
+   "archetype": "donut",
+   "message_type": "component",
+   "lead_message": {
+    "text": "El 62% de los procesos sigue siendo manual y de ahí salen los retrasos y las roturas de stock",
+    "numbers": [
+     {
+      "text": "62%",
+      "data_ref": "m1"
+     }
+    ],
+    "clauses": 1
+   },
+   "unit_line": "**Cadena de suministro de Aurora**, % sobre el total, 2026",
+   "layout": {
+    "variant": "takeaway_sidebar",
+    "sidebar": {
+     "kind": "bullets",
+     "header": "El problema es el proceso, no el volumen",
+     "bullets": [
+      "**Procesos:** más de seis de cada diez pasos dependen de una persona",
+      "**Entregas:** casi una de cada cinco llega tarde",
+      "**Stock:** una de cada once referencias se agota cada mes"
+     ]
+    }
+   },
+   "body": {
+    "kind": "donut",
+    "items": [
+     {
+      "label": "Procesos con pasos manuales",
+      "sub": "del total",
+      "point": {
+       "data_ref": "m1"
+      },
+      "emphasis": true,
+      "detail": [
+       "Pedidos y reposición por hoja de cálculo",
+       "Sin alertas automáticas"
+      ]
+     },
+     {
+      "label": "Pedidos con retraso",
+      "sub": "del total",
+      "point": {
+       "data_ref": "m2"
+      },
+      "detail": [
+       "Concentrados en picos de campaña",
+       "Sin visibilidad de proveedor"
+      ]
+     },
+     {
+      "label": "Referencias sin stock",
+      "sub": "cada mes",
+      "point": {
+       "data_ref": "m3"
+      },
+      "detail": [
+       "Previsión por promedios históricos",
+       "Reposición tardía"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2",
+   "role": "content",
+   "section_id": "2",
+   "status": "filled",
+   "archetype": "cg-steps",
+   "message_type": "component",
+   "lead_message": {
+    "text": "El ahorro crece en cada fase y llega a 12 M€ al año cuando el modelo cubre toda la red",
+    "numbers": [
+     {
+      "text": "12 M€",
+      "data_ref": "p4"
+     }
+    ],
+    "clauses": 1
+   },
+   "unit_line": "**Ahorro anual recurrente por fase**, millones de euros, año 3",
+   "layout": {
+    "variant": "takeaway_sidebar",
+    "sidebar": {
+     "kind": "bullets",
+     "header": "Cada fase se paga con la anterior",
+     "bullets": [
+      "**Fase 1:** unifica los datos y ya reduce el trabajo manual",
+      "**Fases 2 y 3:** previsión y reposición generan la mayor parte del salto",
+      "**Fase 4:** extiende el modelo a toda la red de tiendas y proveedores"
+     ]
+    }
+   },
+   "body": {
+    "kind": "steps",
+    "items": [
+     {
+      "label": "Fase 1 · Datos unificados",
+      "point": {
+       "data_ref": "p1"
+      }
+     },
+     {
+      "label": "Fase 2 · Previsión de demanda",
+      "point": {
+       "data_ref": "p2"
+      }
+     },
+     {
+      "label": "Fase 3 · Reposición autónoma",
+      "point": {
+       "data_ref": "p3"
+      }
+     },
+     {
+      "label": "Fase 4 · Red completa",
+      "point": {
+       "data_ref": "p4"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "3",
+   "role": "content",
+   "section_id": "2",
+   "status": "filled",
+   "archetype": "cg-dots",
+   "message_type": "component",
+   "lead_message": {
+    "text": "Datos e IA concentran la inversión y la operación recibe la menor parte, porque el ahorro nace en los modelos",
+    "numbers": [],
+    "clauses": 1
+   },
+   "unit_line": "**Inversión a tres años por pilar**, millones de euros",
+   "layout": {
+    "variant": "takeaway_sidebar",
+    "sidebar": {
+     "kind": "bullets",
+     "header": "La inversión sigue al ahorro",
+     "bullets": [
+      "**Datos:** la base que hace posibles las fases siguientes",
+      "**IA:** previsión y reposición, donde nace el ahorro",
+      "**Operación:** formación y cambio para que el equipo lo adopte"
+     ]
+    }
+   },
+   "body": {
+    "kind": "dots",
+    "items": [
+     {
+      "label": "Plataforma de datos",
+      "point": {
+       "data_ref": "i1"
+      }
+     },
+     {
+      "label": "Modelos de IA",
+      "point": {
+       "data_ref": "i2"
+      }
+     },
+     {
+      "label": "Operación y cambio",
+      "point": {
+       "data_ref": "i3"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "4",
+   "role": "content",
+   "section_id": "2",
+   "status": "filled",
+   "archetype": "from-to",
+   "message_type": "argument",
+   "lead_message": {
+    "text": "El modelo operativo pasa de reaccionar a las incidencias a anticiparlas con datos",
+    "numbers": [],
+    "clauses": 1
+   },
+   "layout": {
+    "variant": "full"
+   },
+   "visual": {
+    "image": {
+     "src": "generated:night",
+     "width": 4.0,
+     "caption": "Operar con anticipación"
+    }
+   },
+   "body": {
+    "kind": "from_to",
+    "from_label": "De: cadena reactiva",
+    "to_label": "A: cadena que anticipa",
+    "rows": [
+     {
+      "label": "Previsión",
+      "from": "Promedios históricos en hojas de cálculo",
+      "to": "Modelo de demanda que se reentrena cada semana",
+      "to_detail": "Incluye promociones, clima y calendario"
+     },
+     {
+      "label": "Reposición",
+      "from": "Pedido manual al detectar la rotura",
+      "to": "Propuesta automática que el planificador aprueba",
+      "to_detail": "Excepciones con prioridad visible"
+     },
+     {
+      "label": "Proveedores",
+      "from": "Seguimiento por correo",
+      "to": "Torre de control con alertas",
+      "to_detail": "Un único panel para toda la red"
+     },
+     {
+      "label": "Equipo",
+      "from": "Apaga fuegos",
+      "to": "Gestiona excepciones",
+      "to_detail": "Formación en cada fase"
+     }
+    ]
+   }
+  },
+  {
+   "id": "6",
+   "role": "content",
+   "section_id": "2",
+   "status": "filled",
+   "archetype": "comparison-table",
+   "message_type": "component",
+   "lead_message": {
+    "text": "Cada fase entrega un resultado medible en meses y suma ahorro hasta llegar a 12 M€ al año",
+    "numbers": [
+     {
+      "text": "12 M€",
+      "data_ref": "p4"
+     }
+    ],
+    "clauses": 1
+   },
+   "unit_line": "**Plan por fases**, ahorro anual recurrente en el año 3",
+   "layout": {
+    "variant": "full"
+   },
+   "body": {
+    "kind": "table",
+    "table_type": "comparison",
+    "columns": [
+     "Qué se hace",
+     "Plazo",
+     "Ahorro anual"
+    ],
+    "rows": [
+     {
+      "label": "Fase 1 · Datos",
+      "cells": [
+       {
+        "text": "Unificar pedidos, stock y proveedores en una sola plataforma"
+       },
+       {
+        "text": "0-4 meses"
+       },
+       {
+        "point": {
+         "data_ref": "p1"
+        }
+       }
+      ]
+     },
+     {
+      "label": "Fase 2 · Previsión",
+      "cells": [
+       {
+        "text": "Modelo de demanda que se reentrena cada semana"
+       },
+       {
+        "text": "4-8 meses"
+       },
+       {
+        "point": {
+         "data_ref": "p2"
+        }
+       }
+      ]
+     },
+     {
+      "label": "Fase 3 · Reposición",
+      "cells": [
+       {
+        "text": "Propuesta automática que el planificador aprueba"
+       },
+       {
+        "text": "8-14 meses"
+       },
+       {
+        "point": {
+         "data_ref": "p3"
+        }
+       }
+      ],
+      "highlight": true
+     },
+     {
+      "label": "Fase 4 · Red completa",
+      "cells": [
+       {
+        "text": "Extender el modelo a todas las tiendas y proveedores"
+       },
+       {
+        "text": "14-24 meses"
+       },
+       {
+        "point": {
+         "data_ref": "p4"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "7",
+   "role": "content",
+   "section_id": "2",
+   "status": "filled",
+   "archetype": "cg-cards",
+   "message_type": "component",
+   "lead_message": {
+    "text": "Tres compromisos hacen que el cambio sea seguro: empezar pequeño, medir y decidir con datos",
+    "numbers": [],
+    "clauses": 1
+   },
+   "layout": {
+    "variant": "full"
+   },
+   "body": {
+    "kind": "cards",
+    "items": [
+     {
+      "tag": "Compromiso 1",
+      "title": "Empezar con un piloto de dos categorías",
+      "text": "Validamos la previsión con datos reales antes de escalar a toda la red."
+     },
+     {
+      "tag": "Compromiso 2",
+      "title": "Medir cada fase contra una meta",
+      "text": "Cada fase tiene un indicador y un umbral acordado con Operaciones.",
+      "featured": true
+     },
+     {
+      "tag": "Compromiso 3",
+      "title": "Decidir con revisión trimestral",
+      "text": "Si el caso de negocio no se cumple, frenamos y recalculamos."
+     }
+    ]
+   }
+  },
+  {
+   "id": "5",
+   "role": "content",
+   "section_id": "3",
+   "status": "filled",
+   "archetype": "cg-figures",
+   "message_type": "component",
+   "lead_message": {
+    "text": "La inversión de 6 M€ se recupera en 6 meses una vez alcanzado un ahorro anual de 12 M€",
+    "numbers": [
+     {
+      "text": "6 M€",
+      "data_ref": "f2"
+     },
+     {
+      "text": "6 meses",
+      "data_ref": "f3"
+     },
+     {
+      "text": "12 M€",
+      "data_ref": "f1"
+     }
+    ],
+    "clauses": 1
+   },
+   "unit_line": "**Caso de negocio**, millones de euros y meses",
+   "layout": {
+    "variant": "full"
+   },
+   "body": {
+    "kind": "figures",
+    "items": [
+     {
+      "caption": "Ahorro anual con el modelo completo",
+      "detail": "millones de euros, año 3",
+      "point": {
+       "data_ref": "f1"
+      }
+     },
+     {
+      "caption": "Inversión total",
+      "detail": "millones de euros, tres años",
+      "point": {
+       "data_ref": "f2"
+      }
+     },
+     {
+      "caption": "Recuperación de la inversión",
+      "detail": "meses desde el run-rate",
+      "point": {
+       "data_ref": "f3"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "role": "end_page",
+   "status": "filled"
+  }
+ ],
+ "data_points": [
+  {
+   "id": "m1",
+   "slide_id": "1",
+   "label": "Procesos de la cadena de suministro con pasos manuales",
+   "value": 0.62,
+   "unit": "%",
+   "period": "2026",
+   "source_id": "s1",
+   "locator": "Datos ilustrativos del cliente (ficticios)"
+  },
+  {
+   "id": "m2",
+   "slide_id": "1",
+   "label": "Pedidos entregados con retraso",
+   "value": 0.18,
+   "unit": "%",
+   "period": "2026",
+   "source_id": "s1",
+   "locator": "Datos ilustrativos del cliente (ficticios)"
+  },
+  {
+   "id": "m3",
+   "slide_id": "1",
+   "label": "Referencias con rotura de stock al mes",
+   "value": 0.09,
+   "unit": "%",
+   "period": "2026",
+   "source_id": "s1",
+   "locator": "Datos ilustrativos del cliente (ficticios)"
+  },
+  {
+   "id": "p1",
+   "slide_id": "2",
+   "label": "Ahorro anual, fase 1 (datos)",
+   "value": 2,
+   "unit": "M",
+   "period": "año 3 de run-rate",
+   "source_id": "s1",
+   "locator": "Datos ilustrativos del cliente (ficticios)"
+  },
+  {
+   "id": "p2",
+   "slide_id": "2",
+   "label": "Ahorro anual, fase 2 (previsión de demanda)",
+   "value": 5,
+   "unit": "M",
+   "period": "año 3 de run-rate",
+   "source_id": "s1",
+   "locator": "Datos ilustrativos del cliente (ficticios)"
+  },
+  {
+   "id": "p3",
+   "slide_id": "2",
+   "label": "Ahorro anual, fase 3 (reposición autónoma)",
+   "value": 8,
+   "unit": "M",
+   "period": "año 3 de run-rate",
+   "source_id": "s1",
+   "locator": "Datos ilustrativos del cliente (ficticios)"
+  },
+  {
+   "id": "p4",
+   "slide_id": "2",
+   "label": "Ahorro anual, fase 4 (red completa)",
+   "value": 12,
+   "unit": "M",
+   "period": "año 3 de run-rate",
+   "source_id": "s1",
+   "locator": "Datos ilustrativos del cliente (ficticios)"
+  },
+  {
+   "id": "i1",
+   "slide_id": "3",
+   "label": "Inversión en plataforma de datos",
+   "value": 3,
+   "unit": "M",
+   "period": "3 años",
+   "source_id": "s1",
+   "locator": "Datos ilustrativos del cliente (ficticios)"
+  },
+  {
+   "id": "i2",
+   "slide_id": "3",
+   "label": "Inversión en modelos de IA",
+   "value": 2,
+   "unit": "M",
+   "period": "3 años",
+   "source_id": "s1",
+   "locator": "Datos ilustrativos del cliente (ficticios)"
+  },
+  {
+   "id": "i3",
+   "slide_id": "3",
+   "label": "Inversión en operación y gestión del cambio",
+   "value": 1,
+   "unit": "M",
+   "period": "3 años",
+   "source_id": "s1",
+   "locator": "Datos ilustrativos del cliente (ficticios)"
+  },
+  {
+   "id": "f1",
+   "slide_id": "5",
+   "label": "Ahorro anual con el modelo completo",
+   "value": 12,
+   "unit": "M",
+   "period": "año 3 de run-rate",
+   "source_id": "s1",
+   "locator": "Datos ilustrativos del cliente (ficticios)"
+  },
+  {
+   "id": "f2",
+   "slide_id": "5",
+   "label": "Inversión total a 3 años",
+   "value": 6,
+   "unit": "M",
+   "period": "3 años",
+   "source_id": "s1",
+   "locator": "Datos ilustrativos del cliente (ficticios)"
+  },
+  {
+   "id": "f3",
+   "slide_id": "5",
+   "label": "Meses para recuperar la inversión",
+   "value": 6,
+   "unit": "",
+   "period": "desde el run-rate",
+   "source_id": "s1",
+   "locator": "Datos ilustrativos del cliente (ficticios)"
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "kind": "user_provided",
+   "name": "Aurora Retail Group, datos ilustrativos (ficticios)"
+  },
+  {
+   "id": "s2",
+   "kind": "derived",
+   "name": "Análisis del equipo Capgemini (ilustrativo)"
+  }
+ ]
+}

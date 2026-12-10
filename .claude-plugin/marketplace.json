@@ -1,0 +1,13 @@
+{
+  "name": "capgemini-gtm",
+  "owner": {
+    "name": "Capgemini GTM"
+  },
+  "plugins": [
+    {
+      "name": "capgemini-decks",
+      "source": "./",
+      "description": "Capgemini deck builder for GTM"
+    }
+  ]
+}

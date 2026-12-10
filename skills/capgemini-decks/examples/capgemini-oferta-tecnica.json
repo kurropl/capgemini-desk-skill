@@ -1,0 +1,1340 @@
+{
+ "spec_version": "0.1",
+ "mode": "deck_detailed",
+ "meta": {
+  "title": "Conversión a S/4HANA",
+  "subtitle": "Oferta técnica y económica para Papelera Norte",
+  "company_name": "Capgemini España",
+  "audience": "Comité de dirección de Papelera Norte",
+  "date": "2026-12-10",
+  "language": "en-US",
+  "confidentiality": "Ejemplo ilustrativo: cliente y cifras ficticios",
+  "theme": "capgemini",
+  "footer": "Papelera Norte - Diciembre 2026 - Conversión a S/4HANA"
+ },
+ "storyline": {
+  "governing_thought": "Papelera Norte debería convertir su ERP a S/4HANA con un arranque Big Bang gobernado por KPIs, porque reduce la parada y fija el riesgo en el precio",
+  "exec_summary": [
+   {
+    "id": "1",
+    "text": "El cliente necesita modernizar su ERP sin parar la producción",
+    "supports": [
+     "1"
+    ]
+   },
+   {
+    "id": "2",
+    "text": "Proponemos un enfoque Brownfield en tres fases con ciclos de conversión y ensayos de corte",
+    "supports": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   {
+    "id": "3",
+    "text": "El equipo, el gobierno y los KPIs aseguran la entrega en el calendario previsto",
+    "supports": [
+     "6a",
+     "6b",
+     "6c",
+     "k"
+    ]
+   },
+   {
+    "id": "4",
+    "text": "La inversión es de 1,65 M€ con bonificaciones y penalizaciones ligadas a KPIs",
+    "supports": [
+     "cap",
+     "e",
+     "t"
+    ]
+   }
+  ],
+  "next_steps": [
+   {
+    "action": "Validar el alcance y el calendario con el comité de dirección",
+    "owner": "Papelera Norte y Capgemini",
+    "timing": "Enero 2027"
+   },
+   {
+    "action": "Firmar la oferta y constituir el equipo",
+    "owner": "Papelera Norte",
+    "timing": "Febrero 2027"
+   }
+  ]
+ },
+ "decision_audit": {
+  "constraints": [
+   {
+    "item": "La parada de producción debe ser mínima",
+    "reflected": true,
+    "effect": "el plan incluye ensayos de corte y KPI de tiempo de parada",
+    "slide_ids": [
+     "3",
+     "k"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "option": "Greenfield completo",
+    "verdict": "rejected",
+    "why": "mayor plazo y coste y más riesgo de negocio",
+    "triage": "body",
+    "slide_ids": [
+     "1"
+    ]
+   }
+  ],
+  "failure_threshold": {
+   "driver": "la duración de la parada en el corte",
+   "threshold": "si los ensayos no cierran el plan de corte el arranque se retrasa",
+   "range": "no dimensionado: se mide en los ensayos",
+   "triage": "body",
+   "slide_ids": [
+    "6c"
+   ]
+  },
+  "consistency": {
+   "headline": "Papelera Norte debería convertir su ERP a S/4HANA con un arranque Big Bang",
+   "holds": true,
+   "fix": ""
+  },
+  "cases": {
+   "base": "los dos ciclos de conversión validan el plan técnico",
+   "stress": "se necesita un tercer ciclo y el arranque se mantiene dentro del calendario",
+   "holds_in_stress": true,
+   "slide_ids": [
+    "6c"
+   ]
+  },
+  "gates": [
+   {
+    "metric": "resultado de los dos ensayos finales",
+    "threshold": "más de 0 tareas críticas abiertas en el plan de corte",
+    "when": "antes de la puesta en marcha",
+    "response": "aplazar el arranque y repetir el ensayo",
+    "slide_ids": [
+     "6c"
+    ]
+   },
+   {
+    "metric": "puntuación global de los KPIs en la revisión trimestral",
+    "threshold": "por debajo de 2,5 sobre 5",
+    "when": "revisión trimestral",
+    "response": "plan de recuperación con el comité de dirección",
+    "slide_ids": [
+     "k"
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "1",
+   "title": "Introducción y entendimiento",
+   "exec_item_id": "1"
+  },
+  {
+   "id": "2",
+   "title": "Objetivos del proyecto",
+   "exec_item_id": "2"
+  },
+  {
+   "id": "3",
+   "title": "Enfoque del proyecto",
+   "exec_item_id": "2"
+  },
+  {
+   "id": "4",
+   "title": "Alcance del proyecto",
+   "exec_item_id": "2"
+  },
+  {
+   "id": "5",
+   "title": "Metodología",
+   "exec_item_id": "2"
+  },
+  {
+   "id": "6",
+   "title": "Organización, equipo y planificación",
+   "exec_item_id": "3"
+  },
+  {
+   "id": "7",
+   "title": "Capacidades y referencias",
+   "exec_item_id": "4"
+  },
+  {
+   "id": "8",
+   "title": "Oferta económica",
+   "exec_item_id": "4"
+  },
+  {
+   "id": "9",
+   "title": "Condiciones contractuales",
+   "exec_item_id": "4"
+  }
+ ],
+ "slides": [
+  {
+   "id": "c",
+   "role": "cover",
+   "status": "filled"
+  },
+  {
+   "id": "es",
+   "role": "exec_summary",
+   "status": "filled",
+   "archetype": "exec-summary",
+   "message_type": "navigation"
+  },
+  {
+   "id": "d1",
+   "role": "section_divider",
+   "section_id": "1",
+   "status": "filled",
+   "archetype": "section-divider",
+   "message_type": "navigation"
+  },
+  {
+   "id": "1",
+   "role": "content",
+   "section_id": "1",
+   "status": "filled",
+   "archetype": "cg-cards",
+   "message_type": "component",
+   "lead_message": {
+    "text": "Papelera Norte necesita pasar a S/4HANA en una sola puesta en marcha y con el mínimo impacto en planta",
+    "numbers": [],
+    "clauses": 1
+   },
+   "layout": {
+    "variant": "full"
+   },
+   "body": {
+    "kind": "cards",
+    "items": [
+     {
+      "tag": "Contexto",
+      "title": "El soporte del ERP actual termina y el negocio no puede parar",
+      "text": "El mantenimiento estándar de SAP ERP actual finaliza y la compañía quiere modernizar sin interrumpir la producción."
+     },
+     {
+      "tag": "Enfoque",
+      "title": "Conversión Brownfield con arranque Big Bang",
+      "text": "Reutiliza procesos, configuración y datos actuales para llegar antes y con menos riesgo.",
+      "featured": true
+     },
+     {
+      "tag": "Resultado",
+      "title": "Un sistema moderno con la menor parada posible",
+      "text": "Ciclos de conversión técnicos y ensayos finales para fijar el plan de corte."
+     }
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "role": "section_divider",
+   "section_id": "2",
+   "status": "filled",
+   "archetype": "section-divider",
+   "message_type": "navigation"
+  },
+  {
+   "id": "2",
+   "role": "content",
+   "section_id": "2",
+   "status": "filled",
+   "archetype": "process-flow",
+   "message_type": "component",
+   "lead_message": {
+    "text": "El proyecto se organiza en cuatro objetivos parciales que se validan uno a uno",
+    "numbers": [],
+    "clauses": 1
+   },
+   "layout": {
+    "variant": "full"
+   },
+   "body": {
+    "kind": "process",
+    "steps": [
+     {
+      "header": "Preparar el entorno actual",
+      "detail": [
+       "Informes de preparación",
+       "Depuración de datos",
+       "Limpieza de código y logs"
+      ],
+      "footer": "Meta: sistema listo para convertir"
+     },
+     {
+      "header": "Convertir y migrar",
+      "detail": [
+       "Ciclos de conversión",
+       "Mockruns técnicos",
+       "Validación técnica"
+      ],
+      "footer": "Meta: conversión validada",
+      "emphasis": true
+     },
+     {
+      "header": "Probar y ensayar el corte",
+      "detail": [
+       "Pruebas funcionales",
+       "Pruebas integradas",
+       "Dress Rehearsals"
+      ],
+      "footer": "Meta: plan de corte cerrado"
+     },
+     {
+      "header": "Arrancar y estabilizar",
+      "detail": [
+       "Puesta en marcha",
+       "Hypercare",
+       "Soporte funcional y técnico"
+      ],
+      "footer": "Meta: operación estable"
+     }
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "role": "section_divider",
+   "section_id": "3",
+   "status": "filled",
+   "archetype": "section-divider",
+   "message_type": "navigation"
+  },
+  {
+   "id": "3",
+   "role": "content",
+   "section_id": "3",
+   "status": "filled",
+   "archetype": "timeline-roadmap",
+   "message_type": "component",
+   "lead_message": {
+    "text": "El enfoque tiene tres fases bien diferenciadas: preliminar, conversión y evolución",
+    "numbers": [],
+    "clauses": 1
+   },
+   "layout": {
+    "variant": "full"
+   },
+   "body": {
+    "kind": "timeline",
+    "periods": [
+     "T1",
+     "T2",
+     "T3",
+     "T4",
+     "T5",
+     "T6"
+    ],
+    "rows": [
+     {
+      "label": "Preliminar",
+      "bars": [
+       {
+        "start": "T1",
+        "end": "T2",
+        "label": "Preparación"
+       }
+      ]
+     },
+     {
+      "label": "Conversión",
+      "bars": [
+       {
+        "start": "T2",
+        "end": "T5",
+        "label": "Ciclos, pruebas y ensayos",
+        "emphasis": true
+       }
+      ]
+     },
+     {
+      "label": "Evolución",
+      "bars": [
+       {
+        "start": "T5",
+        "end": "T6",
+        "label": "Hypercare y mejora continua"
+       }
+      ]
+     }
+    ],
+    "milestones": [
+     {
+      "at": "T5",
+      "label": "Puesta en marcha"
+     }
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "role": "section_divider",
+   "section_id": "4",
+   "status": "filled",
+   "archetype": "section-divider",
+   "message_type": "navigation"
+  },
+  {
+   "id": "4",
+   "role": "content",
+   "section_id": "4",
+   "status": "filled",
+   "archetype": "comparison-table",
+   "message_type": "component",
+   "lead_message": {
+    "text": "El alcance cubre desde la preparación hasta el soporte posterior al arranque, con un entregable claro por actividad",
+    "numbers": [],
+    "clauses": 1
+   },
+   "layout": {
+    "variant": "full"
+   },
+   "body": {
+    "kind": "table",
+    "table_type": "comparison",
+    "columns": [
+     "Qué incluye",
+     "Entregable"
+    ],
+    "rows": [
+     {
+      "label": "Actividades preliminares",
+      "cells": [
+       {
+        "text": "Readiness Check, depuración de datos y limpieza de logs"
+       },
+       {
+        "text": "Informe de impactos y sistema depurado"
+       }
+      ]
+     },
+     {
+      "label": "Conversión técnica",
+      "cells": [
+       {
+        "text": "Ciclos de conversión y mockruns"
+       },
+       {
+        "text": "Plan técnico de corte"
+       }
+      ],
+      "highlight": true
+     },
+     {
+      "label": "Adaptaciones funcionales",
+      "cells": [
+       {
+        "text": "Impactos funcionales y código a medida"
+       },
+       {
+        "text": "Procesos adaptados"
+       }
+      ]
+     },
+     {
+      "label": "Pruebas y formación",
+      "cells": [
+       {
+        "text": "Unitarias, integradas, rendimiento y usuario"
+       },
+       {
+        "text": "Informe de calidad y usuarios formados"
+       }
+      ]
+     },
+     {
+      "label": "Soporte post arranque",
+      "cells": [
+       {
+        "text": "Hypercare y soporte funcional y técnico"
+       },
+       {
+        "text": "Operación estable"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "role": "section_divider",
+   "section_id": "5",
+   "status": "filled",
+   "archetype": "section-divider",
+   "message_type": "navigation"
+  },
+  {
+   "id": "5",
+   "role": "content",
+   "section_id": "5",
+   "status": "filled",
+   "archetype": "process-flow",
+   "message_type": "component",
+   "lead_message": {
+    "text": "La metodología combina fases secuenciales con ciclos cortos de conversión y validación",
+    "numbers": [],
+    "clauses": 1
+   },
+   "layout": {
+    "variant": "full"
+   },
+   "body": {
+    "kind": "process",
+    "steps": [
+     {
+      "header": "Descubrir",
+      "detail": [
+       "Análisis de impacto",
+       "Plan del proyecto",
+       "Equipo y gobierno"
+      ]
+     },
+     {
+      "header": "Explorar",
+      "detail": [
+       "Talleres de proceso",
+       "Diseño de adaptaciones",
+       "Prioridades"
+      ]
+     },
+     {
+      "header": "Construir",
+      "detail": [
+       "Conversión y remediación",
+       "Pruebas por ciclo",
+       "Calidad por hitos"
+      ],
+      "emphasis": true
+     },
+     {
+      "header": "Desplegar",
+      "detail": [
+       "Ensayos de corte",
+       "Plan de corte",
+       "Puesta en marcha"
+      ]
+     },
+     {
+      "header": "Operar",
+      "detail": [
+       "Hypercare",
+       "Transferencia a soporte",
+       "Mejora continua"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "role": "section_divider",
+   "section_id": "6",
+   "status": "filled",
+   "archetype": "section-divider",
+   "message_type": "navigation"
+  },
+  {
+   "id": "6a",
+   "role": "content",
+   "section_id": "6",
+   "status": "filled",
+   "archetype": "comparison-table",
+   "message_type": "component",
+   "lead_message": {
+    "text": "El equipo combina perfiles de gestión, arquitectura y consultoría con experiencia contrastada en conversiones",
+    "numbers": [],
+    "clauses": 1
+   },
+   "layout": {
+    "variant": "full"
+   },
+   "body": {
+    "kind": "table",
+    "table_type": "comparison",
+    "columns": [
+     "Perfil",
+     "Experiencia mínima"
+    ],
+    "rows": [
+     {
+      "label": "Jefe de proyecto",
+      "cells": [
+       {
+        "text": "Interlocutor principal con el cliente; visión global e integrada"
+       },
+       {
+        "text": "Gestión de proyectos SAP"
+       }
+      ]
+     },
+     {
+      "label": "Arquitecto de solución",
+      "cells": [
+       {
+        "text": "Lidera la conversión desde la visión funcional y técnica"
+       },
+       {
+        "text": "Conversiones S/4HANA Brownfield"
+       }
+      ]
+     },
+     {
+      "label": "Arquitecto Basis",
+      "cells": [
+       {
+        "text": "Responsable de la parte técnica de conversión y entornos"
+       },
+       {
+        "text": "Basis en conversiones a S/4HANA"
+       }
+      ]
+     },
+     {
+      "label": "Líder de pruebas",
+      "cells": [
+       {
+        "text": "Define la estrategia y coordina los ciclos de prueba"
+       },
+       {
+        "text": "Pruebas en proyectos SAP"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "6b",
+   "role": "content",
+   "section_id": "6",
+   "status": "filled",
+   "archetype": "cg-tiers",
+   "message_type": "component",
+   "lead_message": {
+    "text": "El gobierno en tres niveles agiliza las decisiones y anticipa los riesgos",
+    "numbers": [],
+    "clauses": 1
+   },
+   "layout": {
+    "variant": "full"
+   },
+   "body": {
+    "kind": "tiers",
+    "items": [
+     {
+      "level": "Nivel estratégico",
+      "forum": "Comité de Dirección",
+      "cadence": "A demanda",
+      "text": "Alinea proyectos y soluciones y gestiona cualquier riesgo con impacto en el negocio."
+     },
+     {
+      "level": "Nivel operativo",
+      "forum": "Comité de Seguimiento",
+      "cadence": "Quincenal",
+      "text": "Control ejecutivo del proyecto: prioridades, decisiones y gestión de riesgos."
+     },
+     {
+      "level": "Nivel de línea de trabajo",
+      "forum": "Reuniones por área de negocio",
+      "cadence": "Semanal",
+      "text": "Seguimiento detallado de cada línea y detección temprana de problemas."
+     }
+    ]
+   }
+  },
+  {
+   "id": "6c",
+   "role": "content",
+   "section_id": "6",
+   "status": "filled",
+   "archetype": "cg-gantt",
+   "message_type": "component",
+   "lead_message": {
+    "text": "El calendario sitúa la puesta en marcha tras dos ciclos de conversión y dos ensayos finales",
+    "numbers": [],
+    "clauses": 1
+   },
+   "layout": {
+    "variant": "full"
+   },
+   "body": {
+    "kind": "gantt",
+    "months": [
+     "MAR",
+     "ABR",
+     "MAY",
+     "JUN",
+     "JUL",
+     "AGO",
+     "SEP",
+     "OCT",
+     "NOV",
+     "DIC"
+    ],
+    "rows": [
+     {
+      "label": "Plan global del proyecto",
+      "kind": "group",
+      "start": 0,
+      "end": 10
+     },
+     {
+      "label": "Actividades preliminares",
+      "start": 0,
+      "end": 2.5
+     },
+     {
+      "label": "Ciclo de conversión 1",
+      "start": 2,
+      "end": 5,
+      "milestones": [
+       2
+      ]
+     },
+     {
+      "label": "Ciclo de conversión 2",
+      "start": 4.5,
+      "end": 7.5
+     },
+     {
+      "label": "Mockruns técnicos",
+      "start": 3,
+      "end": 7
+     },
+     {
+      "label": "Dress Rehearsals",
+      "start": 7.5,
+      "end": 9,
+      "milestones": [
+       8.2
+      ]
+     },
+     {
+      "label": "Puesta en marcha",
+      "start": 9,
+      "end": 9.6,
+      "milestones": [
+       9.3
+      ],
+      "note": "Big Bang"
+     },
+     {
+      "label": "Hypercare y soporte",
+      "kind": "group",
+      "start": 9.6,
+      "end": 10
+     }
+    ]
+   }
+  },
+  {
+   "id": "k",
+   "role": "content",
+   "section_id": "6",
+   "status": "filled",
+   "archetype": "comparison-table",
+   "message_type": "component",
+   "lead_message": {
+    "text": "Seis indicadores con peso propio miden el éxito del proyecto y determinan bonificaciones y penalizaciones",
+    "numbers": [],
+    "clauses": 1
+   },
+   "unit_line": "**KPIs de seguimiento**, peso sobre la puntuación global",
+   "layout": {
+    "variant": "full"
+   },
+   "body": {
+    "kind": "table",
+    "table_type": "data",
+    "columns": [
+     "Qué mide",
+     "Peso"
+    ],
+    "rows": [
+     {
+      "label": "Plazos",
+      "cells": [
+       {
+        "text": "Entregables e hitos completados a tiempo"
+       },
+       {
+        "point": {
+         "data_ref": "k1"
+        }
+       }
+      ]
+     },
+     {
+      "label": "Tiempo de parada",
+      "cells": [
+       {
+        "text": "Parada máxima del sistema productivo en el corte"
+       },
+       {
+        "point": {
+         "data_ref": "k2"
+        }
+       }
+      ],
+      "highlight": true
+     },
+     {
+      "label": "Calidad",
+      "cells": [
+       {
+        "text": "Puertas de calidad superadas sin anomalías altas"
+       },
+       {
+        "point": {
+         "data_ref": "k3"
+        }
+       }
+      ]
+     },
+     {
+      "label": "Satisfacción",
+      "cells": [
+       {
+        "text": "Encuesta trimestral al equipo core del cliente"
+       },
+       {
+        "point": {
+         "data_ref": "k4"
+        }
+       }
+      ]
+     },
+     {
+      "label": "Mitigación de riesgos",
+      "cells": [
+       {
+        "text": "Riesgos con plan de mitigación definido"
+       },
+       {
+        "point": {
+         "data_ref": "k5"
+        }
+       }
+      ]
+     },
+     {
+      "label": "Adopción",
+      "cells": [
+       {
+        "text": "Uso del nuevo modelo tras el arranque"
+       },
+       {
+        "point": {
+         "data_ref": "k6"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "d7",
+   "role": "section_divider",
+   "section_id": "7",
+   "status": "filled",
+   "archetype": "section-divider",
+   "message_type": "navigation"
+  },
+  {
+   "id": "cap",
+   "role": "content",
+   "section_id": "7",
+   "status": "filled",
+   "archetype": "cg-figures",
+   "message_type": "component",
+   "lead_message": {
+    "text": "Capgemini aporta una práctica SAP madura y una red global de profesionales certificados",
+    "numbers": [
+     {
+      "text": "14.000",
+      "data_ref": "c3"
+     }
+    ],
+    "clauses": 1
+   },
+   "unit_line": "**Capacidades de Capgemini en SAP**, cifras ilustrativas",
+   "layout": {
+    "variant": "full"
+   },
+   "body": {
+    "kind": "figures",
+    "items": [
+     {
+      "caption": "Décadas de experiencia en SAP",
+      "detail": "décadas",
+      "point": {
+       "data_ref": "c1"
+      }
+     },
+     {
+      "caption": "Proyectos de conversión a S/4HANA en España",
+      "detail": "acumulado",
+      "point": {
+       "data_ref": "c2"
+      }
+     },
+     {
+      "caption": "Profesionales certificados SAP",
+      "detail": "equipo global",
+      "point": {
+       "data_ref": "c3"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "d8",
+   "role": "section_divider",
+   "section_id": "8",
+   "status": "filled",
+   "archetype": "section-divider",
+   "message_type": "navigation"
+  },
+  {
+   "id": "e",
+   "role": "content",
+   "section_id": "8",
+   "status": "filled",
+   "archetype": "cg-pricing",
+   "message_type": "component",
+   "lead_message": {
+    "text": "La inversión total del escenario estándar es de 1,65 M€ tras el descuento comercial",
+    "numbers": [
+     {
+      "text": "1,65 M€",
+      "data_ref": "e14"
+     }
+    ],
+    "clauses": 1
+   },
+   "layout": {
+    "variant": "full"
+   },
+   "body": {
+    "kind": "pricing",
+    "columns": [
+     "Fase",
+     "Concepto",
+     "Importe"
+    ],
+    "groups": [
+     {
+      "name": "Actividades preliminares",
+      "lines": [
+       {
+        "concept": "Readiness Check y ATC",
+        "point": {
+         "data_ref": "e1"
+        }
+       },
+       {
+        "concept": "Depuración de datos",
+        "point": {
+         "data_ref": "e2"
+        }
+       },
+       {
+        "concept": "Limpieza de logs",
+        "point": {
+         "data_ref": "e3"
+        }
+       }
+      ],
+      "subtotal": {
+       "label": "Total actividades preliminares",
+       "point": {
+        "data_ref": "e4"
+       }
+      }
+     },
+     {
+      "name": "Proyecto",
+      "lines": [
+       {
+        "concept": "Conversión técnica",
+        "point": {
+         "data_ref": "e5"
+        }
+       },
+       {
+        "concept": "Remediación de código",
+        "point": {
+         "data_ref": "e6"
+        }
+       },
+       {
+        "concept": "Adaptaciones funcionales",
+        "point": {
+         "data_ref": "e7"
+        }
+       },
+       {
+        "concept": "Pruebas y puesta en marcha",
+        "point": {
+         "data_ref": "e8"
+        }
+       },
+       {
+        "concept": "Gestión del proyecto y del cambio",
+        "point": {
+         "data_ref": "e9"
+        }
+       }
+      ],
+      "subtotal": {
+       "label": "Total proyecto",
+       "point": {
+        "data_ref": "e10"
+       }
+      }
+     },
+     {
+      "name": "Soporte",
+      "lines": [
+       {
+        "concept": "Soporte post arranque",
+        "point": {
+         "data_ref": "e11"
+        }
+       }
+      ]
+     }
+    ],
+    "totals": [
+     {
+      "label": "Precio del escenario estándar",
+      "point": {
+       "data_ref": "e12"
+      }
+     },
+     {
+      "label": "Descuento comercial",
+      "point": {
+       "data_ref": "e13"
+      }
+     },
+     {
+      "label": "Precio total",
+      "point": {
+       "data_ref": "e14"
+      },
+      "emphasis": true
+     }
+    ],
+    "notes": [
+     "Los importes no incluyen IVA.",
+     "Cifras ilustrativas de ejemplo; no corresponden a ninguna oferta real."
+    ]
+   }
+  },
+  {
+   "id": "d9",
+   "role": "section_divider",
+   "section_id": "9",
+   "status": "filled",
+   "archetype": "section-divider",
+   "message_type": "navigation"
+  },
+  {
+   "id": "t",
+   "role": "content",
+   "section_id": "9",
+   "status": "filled",
+   "archetype": "bullet-argument",
+   "message_type": "component",
+   "lead_message": {
+    "text": "Las condiciones contractuales fijan colaboración, confidencialidad y responsabilidades de cada parte",
+    "numbers": [],
+    "clauses": 1
+   },
+   "layout": {
+    "variant": "full"
+   },
+   "body": {
+    "kind": "text",
+    "style": "bullets",
+    "bullets": [
+     {
+      "text": "Colaboración: la implicación del cliente es imprescindible para cumplir los plazos acordados"
+     },
+     {
+      "text": "Garantía profesional: los servicios los presta personal cualificado con la diligencia debida"
+     },
+     {
+      "text": "Confidencialidad: ambas partes protegen la información intercambiada durante y después del proyecto"
+     },
+     {
+      "text": "Propiedad intelectual: se respetan las licencias de terceros y los derechos de cada parte"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "role": "end_page",
+   "status": "filled"
+  }
+ ],
+ "data_points": [
+  {
+   "id": "k1",
+   "slide_id": "k",
+   "label": "Peso del KPI plazos",
+   "value": 0.15,
+   "unit": "%",
+   "period": "proyecto",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "k2",
+   "slide_id": "k",
+   "label": "Peso del KPI tiempo de parada",
+   "value": 0.2,
+   "unit": "%",
+   "period": "proyecto",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "k3",
+   "slide_id": "k",
+   "label": "Peso del KPI calidad",
+   "value": 0.15,
+   "unit": "%",
+   "period": "proyecto",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "k4",
+   "slide_id": "k",
+   "label": "Peso del KPI satisfacción",
+   "value": 0.1,
+   "unit": "%",
+   "period": "proyecto",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "k5",
+   "slide_id": "k",
+   "label": "Peso del KPI mitigación de riesgos",
+   "value": 0.2,
+   "unit": "%",
+   "period": "proyecto",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "k6",
+   "slide_id": "k",
+   "label": "Peso del KPI adopción",
+   "value": 0.2,
+   "unit": "%",
+   "period": "proyecto",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "c1",
+   "slide_id": "cap",
+   "label": "Años de experiencia de Capgemini en SAP",
+   "value": 4,
+   "unit": "",
+   "period": "décadas (ilustrativo)",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "c2",
+   "slide_id": "cap",
+   "label": "Proyectos de conversión a S/4HANA en España",
+   "value": 60,
+   "unit": "",
+   "period": "acumulado (ilustrativo)",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "c3",
+   "slide_id": "cap",
+   "label": "Profesionales certificados SAP en el equipo global",
+   "value": 14000,
+   "unit": "",
+   "period": "2026 (ilustrativo)",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "e1",
+   "slide_id": "e",
+   "label": "Actividades preliminares: Readiness Check y ATC",
+   "value": 18000,
+   "unit": "€",
+   "period": "oferta",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "e2",
+   "slide_id": "e",
+   "label": "Actividades preliminares: depuración de datos",
+   "value": 42000,
+   "unit": "€",
+   "period": "oferta",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "e3",
+   "slide_id": "e",
+   "label": "Actividades preliminares: limpieza de logs",
+   "value": 36000,
+   "unit": "€",
+   "period": "oferta",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "e4",
+   "slide_id": "e",
+   "label": "Subtotal actividades preliminares",
+   "value": 96000,
+   "unit": "€",
+   "period": "oferta",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "e5",
+   "slide_id": "e",
+   "label": "Conversión técnica",
+   "value": 310000,
+   "unit": "€",
+   "period": "oferta",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "e6",
+   "slide_id": "e",
+   "label": "Remediación de código",
+   "value": 280000,
+   "unit": "€",
+   "period": "oferta",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "e7",
+   "slide_id": "e",
+   "label": "Adaptaciones funcionales",
+   "value": 260000,
+   "unit": "€",
+   "period": "oferta",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "e8",
+   "slide_id": "e",
+   "label": "Pruebas y puesta en marcha",
+   "value": 330000,
+   "unit": "€",
+   "period": "oferta",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "e9",
+   "slide_id": "e",
+   "label": "Gestión del proyecto y del cambio",
+   "value": 300000,
+   "unit": "€",
+   "period": "oferta",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "e10",
+   "slide_id": "e",
+   "label": "Subtotal proyecto",
+   "value": 1480000,
+   "unit": "€",
+   "period": "oferta",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "e11",
+   "slide_id": "e",
+   "label": "Soporte post arranque",
+   "value": 120000,
+   "unit": "€",
+   "period": "oferta",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "e12",
+   "slide_id": "e",
+   "label": "Precio total del escenario estándar",
+   "value": 1696000,
+   "unit": "€",
+   "period": "oferta",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "e13",
+   "slide_id": "e",
+   "label": "Descuento comercial",
+   "value": -46000,
+   "unit": "€",
+   "period": "oferta",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  },
+  {
+   "id": "e14",
+   "slide_id": "e",
+   "label": "Precio total con descuento",
+   "value": 1650000,
+   "unit": "€",
+   "period": "oferta",
+   "source_id": "s1",
+   "locator": "Oferta ilustrativa (cifras ficticias)"
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "kind": "user_provided",
+   "name": "Oferta ilustrativa de Capgemini (cifras ficticias)"
+  },
+  {
+   "id": "s2",
+   "kind": "derived",
+   "name": "Análisis del equipo Capgemini (ilustrativo)"
+  }
+ ]
+}

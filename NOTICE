@@ -1,0 +1,11 @@
+Attributions
+
+This skill is a derivative of hire-your-mck by Brian Lee (https://github.com/brianlee0113/hire-your-mck), MIT license. Its license and copyright notice apply to the original engine files.
+
+The design guidance in references/design-direction.md and references/gtm-playbook.md was written from the ideas of these open-source projects. No files or text were copied; each idea is restated in our own words:
+- taste-skill by Leonxlnx (MIT): rules against generic AI-looking design.
+- UI UX Pro Max by nextlevelbuilder (MIT): reasoning about audience, emotion and hierarchy; copy formulas.
+- awesome-design-md by VoltAgent (MIT): the idea of a DESIGN.md design-system file (references/DESIGN.md is our own content).
+
+Capgemini colors, typography and brand rules come from the Capgemini Visual Identity Playbook 2026 (internal use). The Capgemini logo and brand assets are not included; supply them through meta.logo_path from official sources.
+Ubuntu Sans is licensed under the Ubuntu Font Licence; install it separately.

@@ -1,0 +1,9 @@
+{
+  "name": "capgemini-decks",
+  "description": "Capgemini presentations, proposals and offers: storyline, brand style, editable PPTX with sourced numbers.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Capgemini GTM"
+  },
+  "license": "MIT"
+}

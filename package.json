@@ -1,0 +1,28 @@
+{
+  "name": "capgemini-decks",
+  "version": "1.0.0",
+  "description": "Capgemini deck builder skill for Claude, GitHub Copilot, Codex, OpenCode and other Agent Skills tools",
+  "bin": {
+    "capgemini-decks": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "skills",
+    "install.py",
+    "README.md",
+    "NOTICE"
+  ],
+  "keywords": [
+    "agent-skills",
+    "claude",
+    "copilot",
+    "codex",
+    "opencode",
+    "capgemini",
+    "pptx"
+  ],
+  "engines": {
+    "node": ">=16.7"
+  },
+  "license": "MIT"
+}
